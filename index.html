@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+  <meta name="theme-color" content="#060d1c">
+  <title>灯渊 · 提灯入地城</title>
+  <link rel="icon" href="assets/title.png">
+  <link rel="preload" href="assets/cover.png" as="image">
+  <link rel="preload" href="assets/title.png" as="image">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="game" data-view="title" aria-label="灯渊">
+    <div id="scene" aria-hidden="true">
+      <img id="cover" src="assets/cover.png" draggable="false" alt="">
+      <canvas id="embers" width="1360" height="765"></canvas>
+    </div>
+    <div id="stage">
+      <canvas id="arena" width="1280" height="720" aria-label="地牢战斗区"></canvas>
+      <div id="hud"></div>
+      <section id="screen" aria-live="polite">
+        <div id="boot" role="status">正在点灯<span>…</span></div>
+      </section>
+      <div id="tools"></div>
+      <div id="touch"></div>
+      <div id="notice" role="status"></div>
+    </div>
+    <input hidden id="backup-file" type="file" accept=".json,application/json">
+    <noscript>请启用浏览器的 JavaScript 后重新打开游戏。</noscript>
+  </main>
+  <script src="src/data.js"></script>
+  <script src="src/world.js"></script>
+  <script src="src/progress.js"></script>
+  <script src="src/game.js"></script>
+  <script src="src/combat.js"></script>
+  <script src="src/enemies.js"></script>
+  <script src="src/art.js"></script>
+  <script src="src/draw.js"></script>
+  <script src="assets/clips.js"></script>
+  <script src="src/sound.js"></script>
+  <script src="src/screens.js"></script>
+  <script src="src/app.js"></script>
+</body>
+</html>
